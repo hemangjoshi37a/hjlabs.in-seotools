@@ -1,0 +1,11 @@
+name = "hjlabs-seotools"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+workers_dev = true
+
+routes = [{ pattern = "seo.hjlabs.in", custom_domain = true }]
+
+[vars]
+ENVIRONMENT = "production"
+SITE_URL = "https://seo.hjlabs.in"
+SITE_NAME = "SEO Tools by hjLabs.in"

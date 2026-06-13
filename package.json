@@ -1,0 +1,13 @@
+{
+  "name": "hjlabs-seotools",
+  "version": "1.0.0",
+  "description": "Free online SEO tools — XML sitemap generator, robots.txt generator, meta description generator. 100% client-side, no signup.",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^3.99.0"
+  }
+}
